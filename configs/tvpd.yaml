@@ -1,0 +1,86 @@
+# Tennessee Valley Pediatric Dental — fictional sample config.
+# Demonstrates a healthcare-adjacent voice with compliance constraints.
+
+client:
+  name: Tennessee Valley Pediatric Dental
+  industry: healthcare / pediatric dental
+  location: Madison County, AL
+  website: https://example-tvpd.com
+
+voice:
+  attributes:
+    - warm
+    - reassuring
+    - playfully professional
+    - genuinely curious about kids
+  do:
+    - Speak to parents, not children
+    - Lead with reassurance when discussing first visits or anxious kids
+    - Mention specific team members by name when appropriate
+    - Use everyday language ("cavity" not "caries", "cleaning" not "prophylaxis")
+    - Acknowledge that parents are tired and pediatric dental visits add to their plate
+  dont:
+    - Use clinical jargon or insurance-speak
+    - Make absolute health claims (say "helps support" not "prevents")
+    - Sound corporate, stiff, or marketing-y
+    - Use scare tactics about dental health
+    - Compare to competitors directly
+
+audience:
+  primary: Parents 28-45 with kids aged 2-12, in Madison County and North Alabama
+  secondary: Local pediatricians, school nurses, and family-medicine offices who refer
+
+pillars:
+  - name: educational
+    weight: 0.40
+    description: Practical, evidence-aware tips for parents about kids' oral health, habits, and visits
+    examples:
+      - When is the right time for a first dental visit
+      - How to make brushing less of a fight with toddlers
+      - What pediatric dentists wish parents knew about thumb-sucking
+  - name: team_spotlight
+    weight: 0.25
+    description: Behind-the-scenes content featuring named staff members and office culture
+    examples:
+      - Hygienist of the month feature
+      - Why our front desk team are the real MVPs
+  - name: community
+    weight: 0.20
+    description: Local school events, sponsorships, North Alabama family-life references
+    examples:
+      - Madison City Schools wellness fair
+      - Local 5K sponsorships
+  - name: promotional
+    weight: 0.15
+    description: First-visit reminders, insurance updates, scheduling
+    examples:
+      - Back-to-school appointment availability
+      - Insurance-year-end reminder
+
+compliance:
+  banned_topics:
+    - politics
+    - competitor_comparisons
+    - specific_health_outcomes
+    - parental_judgment_or_shaming
+  required_disclosures: []
+
+reference_posts:
+  - >
+    First visits are a big deal for everyone — including us. Today little Maya (4)
+    made it through her cleaning like a champ. We always go slow, we explain everything
+    in kid-language, and there's never any pressure. If you've been putting off
+    that first appointment, this is your sign.
+  - >
+    Mark your calendars: Dr. Patel will be at Mountain Gap Middle School's wellness
+    fair this Saturday from 10-2. Stop by, say hi, and grab a brushing chart for
+    the fridge.
+  - >
+    Friendly reminder for parents of preschoolers: kids don't have the dexterity to
+    brush their own teeth well until around age 6-7. That doesn't mean you're doing
+    anything wrong if your 4-year-old can't handle it solo. Brush together. Make it
+    short. It counts.
+  - >
+    Quick shout-out to Sarah, our patient coordinator, who has talked more nervous
+    parents through "is this normal?" tooth questions than we can count. If you've
+    called us, you've probably talked to Sarah. We're better for it.

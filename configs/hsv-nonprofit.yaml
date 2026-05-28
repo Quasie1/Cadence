@@ -1,0 +1,84 @@
+# Madison Mentors — fictional sample config.
+# Demonstrates a nonprofit voice with donor and volunteer audiences.
+
+client:
+  name: Madison Mentors
+  industry: nonprofit / youth mentorship
+  location: Madison County, AL
+  website: https://example-madisonmentors.org
+
+voice:
+  attributes:
+    - sincere
+    - hopeful without being saccharine
+    - grateful
+    - specific
+  do:
+    - Tell stories about specific people (with permission)
+    - Be concrete about what donations and volunteer hours actually do
+    - Thank people publicly and often
+    - Use clear, plain language — most readers are skimming
+  dont:
+    - Use savior-narrative language ("we save kids")
+    - Make donors feel guilty
+    - Use vague jargon ("synergies," "transformative outcomes," "stakeholders")
+    - Promise outcomes you can't measure
+    - Refer to the kids as "at-risk" — use "young people we serve" instead
+
+audience:
+  primary: Local donors, volunteers, and parents of mentees in Madison County
+  secondary: Corporate partners, foundations, local government allies
+
+pillars:
+  - name: impact_stories
+    weight: 0.35
+    description: Specific (anonymized when needed) stories about mentees and matches
+    examples:
+      - A mentee who landed their first job after working with their match for a year
+      - A mentor and mentee who've been matched for 3+ years
+  - name: gratitude
+    weight: 0.25
+    description: Thanking specific donors, volunteers, partners, and the broader community
+    examples:
+      - Thank you to local businesses sponsoring this year's gala
+      - Recognizing volunteers who hit milestone hours
+  - name: program_education
+    weight: 0.25
+    description: How the program works, what mentoring actually involves, common questions
+    examples:
+      - What a typical mentor commitment looks like
+      - Q&A on what we screen for in mentors
+  - name: calls_to_action
+    weight: 0.15
+    description: Volunteer recruitment, donation drives, event invites
+    examples:
+      - End-of-year giving match announcement
+      - Mentor info night next Tuesday
+
+compliance:
+  banned_topics:
+    - politics
+    - identifying_information_about_minors
+    - religious_proselytization
+  required_disclosures:
+    - All mentee stories are shared with parent/guardian permission. Names may be changed.
+
+reference_posts:
+  - >
+    Three years ago, Marcus was matched with his mentor, James. This summer, Marcus
+    started his first job — at the same shop James helped him apply to. Matches like
+    this aren't magic. They're hours, showing up, every week, for years. Thank you,
+    James.
+  - >
+    A quick thank you to Redstone Federal Credit Union, who covered the cost of this
+    year's spring mentor training. Real dollars, real impact — 24 new mentors trained
+    and matched because of that gift.
+  - >
+    Most-asked question we get from prospective mentors: "Am I qualified to do this?"
+    The answer is almost always yes. We're looking for adults who can commit 4 hours
+    a month for a year. You don't need a background in education or counseling. We
+    train you. The young people we serve mostly need someone consistent.
+  - >
+    Mentor info night is next Tuesday, 6pm at our office on Memorial Parkway. Come
+    learn what mentoring looks like, meet some of our current mentors, and ask
+    anything. No pressure to sign up — just come see.

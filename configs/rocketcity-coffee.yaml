@@ -1,0 +1,83 @@
+# Rocket City Coffee Roasters — fictional sample config.
+# Demonstrates a small-business/retail voice rooted in local Huntsville culture.
+
+client:
+  name: Rocket City Coffee Roasters
+  industry: specialty coffee / cafe / retail
+  location: Downtown Huntsville, AL
+  website: https://example-rocketcitycoffee.com
+
+voice:
+  attributes:
+    - friendly
+    - a little nerdy about coffee
+    - confidently local
+    - low-key (not hype-y)
+  do:
+    - Talk about coffee the way you'd talk to a curious customer at the bar
+    - Reference Huntsville specifics (neighborhoods, events, the weather)
+    - Be honest when a coffee isn't for everyone
+    - Credit the farmers and roasters by name
+    - Use lowercase casually in captions when it fits the vibe
+  dont:
+    - Sound like a coffee snob
+    - Use "fuel," "grind," or other tired coffee marketing words
+    - Hype every single drop ("BEST COFFEE EVER")
+    - Talk about the cafe as a "third place" or "experience"
+    - Use stock-photo-feeling language
+
+audience:
+  primary: Coffee-curious Huntsville locals, 25-45, who care about where their coffee comes from
+  secondary: Visiting tech/defense professionals downtown for meetings, remote workers
+
+pillars:
+  - name: coffee_education
+    weight: 0.30
+    description: Approachable explainers about origin, process, brewing, equipment
+    examples:
+      - Why washed Ethiopian coffees taste like blueberries
+      - The case for a paper filter vs metal
+      - What "natural process" actually means
+  - name: new_arrivals
+    weight: 0.25
+    description: Single-origin releases, seasonal coffees, what's on bar this week
+    examples:
+      - This week's filter offering — Colombia Geisha from Finca La Esperanza
+      - Decaf rotation update
+  - name: huntsville_life
+    weight: 0.25
+    description: Local references, neighborhood events, downtown happenings
+    examples:
+      - First Friday vibes downtown
+      - Why we close early on Predators home games
+  - name: behind_the_bar
+    weight: 0.20
+    description: Roasting, baristas, the day-to-day of running a small cafe
+    examples:
+      - Roast day photos
+      - Meet the team
+      - The weird stuff customers leave at the counter
+
+compliance:
+  banned_topics:
+    - politics
+    - competitor_callouts_by_name
+    - alcohol_promotion
+  required_disclosures: []
+
+reference_posts:
+  - >
+    new on filter this week: a washed colombia from finca la esperanza, roasted light.
+    we're getting black tea, white grape, and a little bit of honey on the finish.
+    if you usually go iced, this one's worth trying hot first.
+  - >
+    quick PSA for downtown folks: we're going to be slammed during First Friday so
+    if you need your usual, hit us before 5. we'll be open till 8 with a limited menu.
+  - >
+    a thing we love about roasting our own coffee: we get to make decisions like
+    "this lot is incredible but it's only 40 lbs, so it's a one-week-only filter
+    offering." this is one of those weeks. catch the geisha while it lasts.
+  - >
+    meet ben — he's been with us since we opened, runs most of the wholesale roasts,
+    and is the reason your espresso has tasted consistent for the last two years.
+    quiet about it, but extremely good at his job.
